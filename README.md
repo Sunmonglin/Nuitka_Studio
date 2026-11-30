@@ -49,7 +49,7 @@ Nuitka Studio 致力于让 Python 程序打包变得更加直观、简单。
 
 ## 软件截图
 
-![用户界面](Nuitka_studio.png)
+![用户界面](Nuitka_Studio.png)
 
 ## 运行环境
 
